@@ -1,0 +1,174 @@
+<?xml version='1.0' encoding='utf-8'?>
+<BH_BP_UPDATE>
+  <OneMedSiteID>40</OneMedSiteID>
+  <OneMedBestNr>543365</OneMedBestNr>
+  <OneMedFtgNr>4960539</OneMedFtgNr>
+  <OneMedBestOEDatum>2025-08-05</OneMedBestOEDatum>
+  <OneMedBestOESign>1bot</OneMedBestOESign>
+  <OneMedBestStatKod>25</OneMedBestStatKod>
+  <OneMedLevOrderNr>294353</OneMedLevOrderNr>
+  <Rows>
+    <OneMedPurchaseRows>
+      <OneMedBestRadNr>10</OneMedBestRadNr>
+      <OneMedArtNr>N53928513</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>20</OneMedBestRadNr>
+      <OneMedArtNr>N53925010</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>30</OneMedBestRadNr>
+      <OneMedArtNr>N539012343</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>40</OneMedBestRadNr>
+      <OneMedArtNr>N53921002</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>50</OneMedBestRadNr>
+      <OneMedArtNr>N539021058</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>60</OneMedBestRadNr>
+      <OneMedArtNr>N53922537</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-01</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>70</OneMedBestRadNr>
+      <OneMedArtNr>N53922522</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>80</OneMedBestRadNr>
+      <OneMedArtNr>N539024505</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>90</OneMedBestRadNr>
+      <OneMedArtNr>N53921040</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>100</OneMedBestRadNr>
+      <OneMedArtNr>N5394104</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>110</OneMedBestRadNr>
+      <OneMedArtNr>N53912341</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>120</OneMedBestRadNr>
+      <OneMedArtNr>N5394125</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>130</OneMedBestRadNr>
+      <OneMedArtNr>N5394124</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>140</OneMedBestRadNr>
+      <OneMedArtNr>N5394580</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>150</OneMedBestRadNr>
+      <OneMedArtNr>N5394127</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>160</OneMedBestRadNr>
+      <OneMedArtNr>N543190400</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>170</OneMedBestRadNr>
+      <OneMedArtNr>N5433227</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>180</OneMedBestRadNr>
+      <OneMedArtNr>N893725200</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>190</OneMedBestRadNr>
+      <OneMedArtNr>N8936036</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>200</OneMedBestRadNr>
+      <OneMedArtNr>N543390100</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>210</OneMedBestRadNr>
+      <OneMedArtNr>N543390102</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>220</OneMedBestRadNr>
+      <OneMedArtNr>N54351011026</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-05-27</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows><OneMedPurchaseRows>
+      <OneMedBestRadNr>230</OneMedBestRadNr>
+      <OneMedArtNr>N5437221</OneMedArtNr>
+      <OneMedBestRestNr>0</OneMedBestRestNr>
+      <OneMedBestBerLevDat>2025-07-01</OneMedBestBerLevDat>
+      <OneMedOrpRadText>1bot: OK</OneMedOrpRadText>
+      <OneMedBestStatKod>25</OneMedBestStatKod>
+    </OneMedPurchaseRows>
+  </Rows>
+</BH_BP_UPDATE>

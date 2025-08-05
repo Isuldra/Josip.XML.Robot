@@ -1,0 +1,35 @@
+{
+  "name": "josip-project-x",
+  "version": "1.0.0",
+  "description": "A modern IDE project with React frontend and Node.js backend",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\" \"npm run dev:python\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev:python": "cd python-services && python -m uvicorn api.main:app --reload --port 8000",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "cd client && npm run build",
+    "build:server": "cd server && npm run build",
+    "test": "npm run test:client && npm run test:server",
+    "test:client": "cd client && npm run test",
+    "test:server": "cd server && npm run test",
+    "lint": "npm run lint:client && npm run lint:server",
+    "lint:client": "cd client && npm run lint",
+    "lint:server": "cd server && npm run lint",
+    "format": "prettier --write \"**/*.{js,jsx,ts,tsx,json,css,md}\"",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install && cd ../python-services && pip install -r requirements.txt",
+    "setup:python": "cd python-services && pip install -r requirements.txt"
+  },
+  "keywords": ["react", "typescript", "nodejs", "express", "vite"],
+  "author": "Josip",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "prettier": "^3.1.0"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ]
+} 
